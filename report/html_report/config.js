@@ -4,7 +4,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Header_tag_1024px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Header_tag_1024px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Header_tag_1024px.png",
         "selector": "header",
         "fileName": "Header_tag_1024px.png",
         "label": "Header tag",
@@ -15,23 +15,22 @@ report({
         "expect": 0,
         "viewportLabel": "1024px",
         "diff": {
-          "isSameDimensions": false,
+          "isSameDimensions": true,
           "dimensionDifference": {
             "width": 0,
-            "height": 1
+            "height": 0
           },
-          "rawMisMatchPercentage": 1.3655598958333333,
-          "misMatchPercentage": "1.37",
-          "analysisTime": 18
-        },
-        "diffImage": "..\\bitmaps_test\\20250812-100640\\failed_diff_Header_tag_1024px.png"
+          "rawMisMatchPercentage": 0.2294921875,
+          "misMatchPercentage": "0.23",
+          "analysisTime": 26
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Header_tag_1200px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Header_tag_1200px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Header_tag_1200px.png",
         "selector": "header",
         "fileName": "Header_tag_1200px.png",
         "label": "Header tag",
@@ -42,23 +41,22 @@ report({
         "expect": 0,
         "viewportLabel": "1200px",
         "diff": {
-          "isSameDimensions": false,
+          "isSameDimensions": true,
           "dimensionDifference": {
             "width": 0,
-            "height": 1
+            "height": 0
           },
-          "rawMisMatchPercentage": 1.1652777777777779,
-          "misMatchPercentage": "1.17",
-          "analysisTime": 23
-        },
-        "diffImage": "..\\bitmaps_test\\20250812-100640\\failed_diff_Header_tag_1200px.png"
+          "rawMisMatchPercentage": 0.19305555555555556,
+          "misMatchPercentage": "0.19",
+          "analysisTime": 45
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Nav_tag_1024px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Nav_tag_1024px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Nav_tag_1024px.png",
         "selector": "nav",
         "fileName": "Nav_tag_1024px.png",
         "label": "Nav tag",
@@ -69,14 +67,14 @@ report({
         "expect": 0,
         "viewportLabel": "1024px",
         "diff": {
-          "isSameDimensions": false,
+          "isSameDimensions": true,
           "dimensionDifference": {
             "width": 0,
-            "height": 1
+            "height": 0
           },
           "rawMisMatchPercentage": 0.11530398322851154,
           "misMatchPercentage": "0.12",
-          "analysisTime": 13
+          "analysisTime": 25
         }
       },
       "status": "pass"
@@ -84,7 +82,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Nav_tag_1200px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Nav_tag_1200px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Nav_tag_1200px.png",
         "selector": "nav",
         "fileName": "Nav_tag_1200px.png",
         "label": "Nav tag",
@@ -95,14 +93,14 @@ report({
         "expect": 0,
         "viewportLabel": "1200px",
         "diff": {
-          "isSameDimensions": false,
+          "isSameDimensions": true,
           "dimensionDifference": {
             "width": 0,
-            "height": 1
+            "height": 0
           },
           "rawMisMatchPercentage": 0.11530398322851154,
           "misMatchPercentage": "0.12",
-          "analysisTime": 15
+          "analysisTime": 18
         }
       },
       "status": "pass"
@@ -110,7 +108,7 @@ report({
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Link_with_data-qa_hover_1024px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Link_with_data-qa_hover_1024px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Link_with_data-qa_hover_1024px.png",
         "selector": "[data-qa=\"hover\"]",
         "fileName": "Link_with_data-qa_hover_1024px.png",
         "label": "Link with data-qa_hover",
@@ -124,20 +122,19 @@ report({
           "isSameDimensions": false,
           "dimensionDifference": {
             "width": 0,
-            "height": 45
+            "height": 23
           },
-          "rawMisMatchPercentage": 10.03623188405797,
-          "misMatchPercentage": "10.04",
-          "analysisTime": 5
-        },
-        "diffImage": "..\\bitmaps_test\\20250812-100640\\failed_diff_Link_with_data-qa_hover_1024px.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 10
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Link_with_data-qa_hover_1200px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Link_with_data-qa_hover_1200px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Link_with_data-qa_hover_1200px.png",
         "selector": "[data-qa=\"hover\"]",
         "fileName": "Link_with_data-qa_hover_1200px.png",
         "label": "Link with data-qa_hover",
@@ -151,20 +148,19 @@ report({
           "isSameDimensions": false,
           "dimensionDifference": {
             "width": 0,
-            "height": 45
+            "height": 23
           },
-          "rawMisMatchPercentage": 10.03623188405797,
-          "misMatchPercentage": "10.04",
-          "analysisTime": 5
-        },
-        "diffImage": "..\\bitmaps_test\\20250812-100640\\failed_diff_Link_with_data-qa_hover_1200px.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 9
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Link_with_class_is-active_1024px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Link_with_class_is-active_1024px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Link_with_class_is-active_1024px.png",
         "selector": "a.is-active",
         "fileName": "Link_with_class_is-active_1024px.png",
         "label": "Link with class_is-active",
@@ -178,20 +174,19 @@ report({
           "isSameDimensions": false,
           "dimensionDifference": {
             "width": 0,
-            "height": 45
+            "height": 23
           },
-          "rawMisMatchPercentage": 9.72972972972973,
-          "misMatchPercentage": "9.73",
-          "analysisTime": 1
-        },
-        "diffImage": "..\\bitmaps_test\\20250812-100640\\failed_diff_Link_with_class_is-active_1024px.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 3
+        }
       },
-      "status": "fail"
+      "status": "pass"
     },
     {
       "pair": {
         "reference": "..\\bitmaps_reference\\Link_with_class_is-active_1200px.png",
-        "test": "..\\bitmaps_test\\20250812-100640\\Link_with_class_is-active_1200px.png",
+        "test": "..\\bitmaps_test\\20250819-184606\\Link_with_class_is-active_1200px.png",
         "selector": "a.is-active",
         "fileName": "Link_with_class_is-active_1200px.png",
         "label": "Link with class_is-active",
@@ -205,15 +200,14 @@ report({
           "isSameDimensions": false,
           "dimensionDifference": {
             "width": 0,
-            "height": -45
+            "height": -23
           },
-          "rawMisMatchPercentage": 9.72972972972973,
-          "misMatchPercentage": "9.73",
-          "analysisTime": 1
-        },
-        "diffImage": "..\\bitmaps_test\\20250812-100640\\failed_diff_Link_with_class_is-active_1200px.png"
+          "rawMisMatchPercentage": 0,
+          "misMatchPercentage": "0.00",
+          "analysisTime": 2
+        }
       },
-      "status": "fail"
+      "status": "pass"
     }
   ]
 });
